@@ -105,4 +105,5 @@ The current forecasting model uses a small sample dataset. Its predictions are f
 
 ## 👩‍💻 Author
 
-Add your name and GitHub profile link here.
+Anshika Rustogi
+[https://github.com/AnshikaRustogi/personal-finance-intelligence..git](https://github.com/AnshikaRustogi/personal-finance-intelligence..git)
