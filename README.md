@@ -59,7 +59,7 @@ personal finance intelligence/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/AnshikaRustogi/personal-finance-intelligence.git
 ```
 
 ### 2. Open the project folder
@@ -95,12 +95,15 @@ python -m streamlit run app.py
 ## 🤖 Machine Learning
 
 ### 1. Isolation Forest
-Used to identify unusual expense transactions.
+
+Used to identify unusual expense transactions based on spending patterns.
 
 ### 2. Linear Regression
+
 Used to demonstrate daily expense forecasting.
 
 ### 3. Model Evaluation
+
 MAE and RMSE are used to evaluate forecasting errors on held-out data.
 
 ## ⚠️ Limitations
@@ -109,5 +112,6 @@ The current forecasting model uses a small sample dataset. Its predictions are f
 
 ## 👩‍💻 Author
 
-Anshika Rustogi
+**Anshika Rustogi**
+
 [GitHub Repository](https://github.com/AnshikaRustogi/personal-finance-intelligence)
