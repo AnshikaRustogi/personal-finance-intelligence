@@ -2,6 +2,10 @@
 
 An interactive expense tracking and analysis dashboard built using Python, Machine Learning and Streamlit.
 
+## 🚀 Live Demo
+
+[Click here to explore Personal Finance Intelligence](https://personal-finance-intelligence-imgzr5s5dymbvs7frw2nre.streamlit.app/)
+
 ## 📌 Project Overview
 
 Personal Finance Intelligence helps users track their expenses, understand spending patterns and explore machine-learning-based insights through an interactive dashboard.
@@ -106,4 +110,4 @@ The current forecasting model uses a small sample dataset. Its predictions are f
 ## 👩‍💻 Author
 
 Anshika Rustogi
-[https://github.com/AnshikaRustogi/personal-finance-intelligence..git](https://github.com/AnshikaRustogi/personal-finance-intelligence..git)
+[GitHub Repository](https://github.com/AnshikaRustogi/personal-finance-intelligence)
